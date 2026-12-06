@@ -1,7 +1,6 @@
     <div class="sponsor-container">
         <div class="container">
             <div class="row">
-
                 <!-- <div class="col-lg-4 col-md-4 col-sm-5 col-xs-12">
                         <p class="text center">Bronze Sponsors</p>
                         <div class="sponsor-holder">
@@ -13,7 +12,7 @@
                             </ul>
                         </div>
                     </div> -->
-                    <div class="col-lg-4 col-md-4 col-sm-5 col-xs-12">
+                    <!-- <div class="col-lg-4 col-md-4 col-sm-5 col-xs-12">
                         <p class="text center">Kits Sponsor</p>
                         <div class="sponsor-holder">
                             <ul>
@@ -23,7 +22,7 @@
                                 </li>                      
                                 </ul>
                         </div>
-                    </div>
+                    </div> -->
                     <div class="col-lg-4 col-md-8 col-sm-5 col-xs-12">
                     <p class="text center">Affiliation</p>
                         <div class="sponsor-holder">

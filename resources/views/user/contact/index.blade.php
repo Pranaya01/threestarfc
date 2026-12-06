@@ -42,12 +42,17 @@
                 <i class="icofont-envelope"></i>
                 <h4>Email:</h4>
                 <p>thstrclub@yahoo.com</p>
+                <p>dhshakya2003@gmail.com</p>
+
               </div>
 
               <div class="phone">
                 <i class="icofont-phone"></i>
                 <h4>Call:</h4>
-                <p>9851055037</p>
+                <p>9851044428 - Gyan Bahadur Shakya, President</p>
+                <p>9841287593 - Jaya Krishna Shrestha, Vice President</p>
+                <p>9860802032 - Dharmendra Raj Shakya, General Secretary</p>
+
               </div>
 
             </div>

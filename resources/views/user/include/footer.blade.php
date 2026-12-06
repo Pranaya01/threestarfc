@@ -24,8 +24,8 @@
           <h4>Contact Us</h4>
             <ul>
               <li><i class="icofont-location-pin"></i> Mangal Bazar, Lalitpur</li>
-              <li><i class="icofont-phone"></i>9841287593, 9860802032</li>
-              <li><i class="icofont-envelope"></i> thstrclub@yahoo.com</li>
+              <li><i class="icofont-phone"></i>9851044428, 9841287593, 9860802032</li>
+              <li><i class="icofont-envelope"></i> thstrclub@yahoo.com, dhshakya2003@gmail.com</li>
             </ul>
           </div>
 
