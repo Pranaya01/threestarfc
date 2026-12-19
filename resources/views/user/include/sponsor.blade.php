@@ -17,7 +17,7 @@
                         <div class="sponsor-holder">
                             <ul>
                                 <li>
-                                    <a href="#" target="_blank"><img src="{{ asset('assets/img/sponsor/euro-passion.jpg') }}" class="img-responsive" alt="AFC">
+                                    <a href="#" target="_blank"><img src="{{ asset('assets/img/sponsor/euro-passion.jpg') }}" class="img-responsive" alt="Euro Passion USA">
                                     </a>
                                 </li>                      
                                 </ul>
